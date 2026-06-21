@@ -44,7 +44,7 @@ jobs:
           echo "Skipping dependency review because dependency graph is not enabled or not visible to this workflow."
           echo "Enable it in repository settings to turn this check back on."
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         if: steps.support.outputs.supported == 'true'
 
       - name: Dependency review
